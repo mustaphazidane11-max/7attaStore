@@ -1,6 +1,6 @@
 /**
  * 7atta Gift JavaScript - Full Version with Particles
- * Preloader, Scroll to Top, Active Nav, 3D Tilt, Floating Particles
+ * Preloader (Logo only), Scroll to Top, Active Nav, 3D Tilt, Floating Particles
  */
 
 (function() {
@@ -15,7 +15,7 @@
     function init() {
         console.log('7atta Gift - Initialized ✓');
 
-        // PRELOADER
+        // PRELOADER - Logo only
         const preloader = document.getElementById('preloader');
         if (preloader) {
             window.addEventListener('load', function() {
@@ -180,7 +180,7 @@
             });
         }
 
-        // VIDEO AUTOPLAY
+        // VIDEO AUTOPLAY (with .webm support)
         const videos = document.querySelectorAll('video');
         videos.forEach(function(video) {
             video.muted = true;
@@ -292,4 +292,4 @@
         console.log('3D Tilt:', isTouchDevice ? 'Disabled (touch device)' : 'Enabled');
         console.log('Floating particles: Enabled');
     }
-})();
+})(); 
